@@ -1,0 +1,5 @@
+# mini-mux (meridian-declan): Run tests locally before making changes.
+[init]
+	defaultBranch = main
+[pull]
+	rebase = true
